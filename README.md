@@ -2,7 +2,7 @@
 
 Integrated semester project (FSD I, DBMS, EDA and DV).
 
-**Team:** Saniya Mehraj Jameel Sayyed ([SCFU125098]) and Shrawasti Dhole ([SCFU125098]) · [CSE] · [Batch-B1]
+**Team:** Saniya Mehraj Jameel Sayyed ([SCFU125098]) and Shrawasti Dhole ([SCFU125074]) · [CSE] · [Batch-B1]
 
 **Live site:** [add GitHub Pages link]
 
