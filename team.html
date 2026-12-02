@@ -1,0 +1,56 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Team | HealthLens</title><meta name="description" content="HealthLens: NFHS district health database and analysis">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<script>try{if(localStorage.theme==='dark')document.documentElement.classList.add('dark')}catch(e){}</script>
+<script src="https://cdn.tailwindcss.com"></script><script>tailwind.config={darkMode:'class'}</script>
+<style>html{scroll-behavior:smooth}body{font-family:Inter,system-ui,sans-serif;animation:fade .6s ease}body,header,footer{transition:background-color .3s,color .3s}
+@keyframes fade{from{opacity:0}to{opacity:1}}@keyframes grad{0%{background-position:0 50%}50%{background-position:100% 50%}100%{background-position:0 50%}}@keyframes rise{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+pre.sql{background:#0f172a;color:#e2e8f0;padding:.75rem;border-radius:.5rem;overflow-x:auto;font-size:.85rem}
+.hero{background:linear-gradient(135deg,#0f766e,#0891b2,#4f46e5);background-size:200% 200%;animation:grad 12s ease infinite;color:#fff;border-radius:1.5rem;padding:3rem 1.25rem;text-align:center}.hero h1{animation:rise .9s ease both}.hero p{animation:rise 1.1s ease both}
+#bar{position:fixed;top:0;left:0;height:3px;width:0;background:#fbbf24;z-index:50}
+.navlink{position:relative}.navlink::after{content:"";position:absolute;left:0;bottom:-4px;height:2px;width:0;background:#fcd34d;transition:width .3s}.navlink:hover::after,.navlink.active::after{width:100%}
+#menu{display:flex;flex-direction:column;gap:.75rem;width:100%;order:3;max-height:0;opacity:0;overflow:hidden;transition:max-height .35s ease,opacity .35s ease}#menu.open{max-height:260px;opacity:1;padding-top:.75rem}
+@media(min-width:768px){#menu{flex-direction:row;gap:1.5rem;width:auto;order:0;max-height:none;opacity:1;overflow:visible;padding:0}}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}.reveal.in{opacity:1;transform:none}
+.coll{display:grid;grid-template-rows:1fr;transition:grid-template-rows .4s ease,opacity .4s ease}.coll>div{overflow:hidden}.coll.closed{grid-template-rows:0fr;opacity:0}
+tbody tr{transition:background-color .2s}tbody tr:hover{background:rgba(13,148,136,.14)}button,a{transition:all .2s}button:active{transform:scale(.96)}
+canvas{max-width:100%}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style></head>
+<body class="bg-slate-50 text-slate-800 dark:bg-slate-900 dark:text-slate-100"><div id="bar"></div>
+<header class="bg-teal-700/95 backdrop-blur text-white sticky top-0 z-20 shadow-md"><div class="max-w-6xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between">
+<a href="index.html" class="text-xl font-bold">HealthLens</a>
+<nav aria-label="Main" id="menu"><a href="index.html" class="navlink">Home</a><a href="database.html" class="navlink">Database</a><a href="analysis.html" class="navlink">Analysis</a><a href="team.html" aria-current="page" class="navlink active">Team</a></nav>
+<div class="flex gap-2"><button id="themeBtn" class="px-3 py-1 rounded bg-teal-900 text-sm" aria-label="Toggle dark mode">Dark mode</button>
+<button id="menuBtn" class="md:hidden px-3 py-1 rounded bg-teal-900 text-sm" aria-label="Open menu" aria-expanded="false">Menu</button></div></div></header>
+<main class="max-w-6xl mx-auto px-4 py-8 space-y-10"><h1 class="text-3xl font-bold text-teal-800 dark:text-teal-300">Team and contributions</h1>
+<section class="grid sm:grid-cols-2 gap-4"><div class="rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 p-5 shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-lg"><h3 class="font-bold text-lg">Saniya Mehraj Jameel Sayyed</h3><p class="text-sm">[Roll No.] · [CSE / AI&amp;ML] · [Batch]</p></div><div class="rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 p-5 shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-lg"><h3 class="font-bold text-lg">Shrawasti Dhole</h3><p class="text-sm">[Roll No.] · [CSE / AI&amp;ML] · [Batch]</p></div></section>
+<section aria-labelledby="rl"><h2 id="rl" class="text-2xl font-bold text-teal-800 dark:text-teal-300 mb-3">Who built what</h2><div class="overflow-x-auto rounded-lg border border-slate-200 dark:border-slate-700"><table class="w-full text-sm"><thead class="bg-teal-700 text-white"><tr><th scope="col" class="px-3 py-2 text-left">Member</th><th scope="col" class="px-3 py-2 text-left">Website pages / features</th><th scope="col" class="px-3 py-2 text-left">DBMS and EDA work</th></tr></thead><tbody><tr><td class="px-3 py-2 border-t border-slate-200 dark:border-slate-700">Saniya Mehraj Jameel Sayyed</td><td class="px-3 py-2 border-t border-slate-200 dark:border-slate-700">[edit] Home page, Analysis page, charts, dark-mode toggle</td><td class="px-3 py-2 border-t border-slate-200 dark:border-slate-700">[edit]</td></tr><tr><td class="px-3 py-2 border-t border-slate-200 dark:border-slate-700">Shrawasti Dhole</td><td class="px-3 py-2 border-t border-slate-200 dark:border-slate-700">[edit] Database page, district table filter, query show/hide, README</td><td class="px-3 py-2 border-t border-slate-200 dark:border-slate-700">[edit]</td></tr></tbody></table></div></section>
+<section aria-labelledby="lk"><h2 id="lk" class="text-2xl font-bold text-teal-800 dark:text-teal-300 mb-3">Links</h2><ul class="list-disc pl-5"><li>GitHub repository: [add link]</li><li>Live website: [add link]</li><li>EDA notebook (Colab): [add link]</li></ul></section>
+<section aria-labelledby="tc"><h2 id="tc" class="text-2xl font-bold text-teal-800 dark:text-teal-300 mb-3">Technology</h2><p>HTML5, Tailwind CSS, JavaScript, Chart.js, Mermaid (ER diagram), MySQL 8, Python (pandas) and Google Colab.</p></section></main>
+<footer class="bg-teal-800 text-white text-sm text-center py-4">Team HealthLens · Data: NFHS-4 and NFHS-5 (IIPS and MoHFW) · Integrated Semester Project</footer>
+<script>(function(){
+var root=document.documentElement;function $(i){return document.getElementById(i)}
+var tb=$('themeBtn'),mb=$('menuBtn'),mn=$('menu');
+function lbl(){tb.textContent=root.classList.contains('dark')?'Light mode':'Dark mode'}lbl();
+tb.addEventListener('click',function(){root.classList.toggle('dark');try{localStorage.theme=root.classList.contains('dark')?'dark':'light'}catch(e){}lbl();if(window.CHARTS)location.reload()});
+mb.addEventListener('click',function(){var o=mn.classList.toggle('open');mb.setAttribute('aria-expanded',String(o));mb.textContent=o?'Close':'Menu'});
+document.querySelectorAll('.toggle').forEach(function(b){b.addEventListener('click',function(){var h=$(b.dataset.target).classList.toggle('closed');b.textContent=h?'Show output':'Hide output';b.setAttribute('aria-expanded',String(!h))})});
+var els=document.querySelectorAll('main h1,main section,main article,main figure');els.forEach(function(e){e.classList.add('reveal')});
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.05});els.forEach(function(e){io.observe(e)})}else{els.forEach(function(e){e.classList.add('in')})}
+document.querySelectorAll('[data-count]').forEach(function(e){var n=+e.dataset.count,t0=null;function st(t){if(!t0)t0=t;var p=Math.min((t-t0)/1400,1);e.textContent=Math.round(n*(1-Math.pow(1-p,3))).toLocaleString('en-IN');if(p<1)requestAnimationFrame(st)}requestAnimationFrame(st)});
+window.addEventListener('scroll',function(){var h=root.scrollHeight-innerHeight;$('bar').style.width=(h>0?scrollY/h*100:0)+'%'},{passive:true});
+var rows=$('rows');
+if(rows&&window.DISTRICTS){var q=$('q'),s=$('st'),c=$('cnt');
+var states=Array.from(new Set(DISTRICTS.map(function(d){return d[0]}))).sort();states.forEach(function(x){var o=document.createElement('option');o.value=o.textContent=x;s.appendChild(o)});
+function f(v){return v===null?'-':v}
+function draw(){var t=q.value.trim().toLowerCase(),st=s.value;var r=DISTRICTS.filter(function(d){return(!st||d[0]===st)&&(!t||d[1].toLowerCase().indexOf(t)>-1)});
+rows.innerHTML=r.length?r.map(function(d){return '<tr>'+d.map(function(v,i){return '<td class="px-3 py-2 border-t border-slate-200 dark:border-slate-700">'+(i<2?v:f(v))+'</td>'}).join('')+'</tr>'}).join(''):'<tr><td colspan="6" class="px-3 py-4 text-center">No district matches. Check the spelling.</td></tr>';c.textContent='Showing '+r.length+' of '+DISTRICTS.length+' districts'}
+q.addEventListener('input',draw);s.addEventListener('change',draw);draw()}
+if(window.CHARTS&&window.Chart){var C=CHARTS,dk=root.classList.contains('dark');Chart.defaults.color=dk?'#e2e8f0':'#334155';Chart.defaults.borderColor=dk?'#475569':'#e2e8f0';Chart.defaults.animation={duration:1400,easing:'easeOutQuart'};
+new Chart($('c1'),{type:'pie',data:{labels:C.tier.labels,datasets:[{data:C.tier.data,backgroundColor:['#34d399','#38bdf8','#f87171']}]}});
+new Chart($('c2'),{type:'bar',data:{labels:C.top.labels,datasets:[{label:'Average cost (Rs)',data:C.top.data,backgroundColor:'#0f766e',borderRadius:4}]},options:{indexAxis:'y',plugins:{legend:{display:false}}}});
+new Chart($('c3'),{type:'bar',data:{labels:C.bins.labels,datasets:[{label:'NFHS-4',data:C.bins.n4,backgroundColor:'#94a3b8',borderRadius:4},{label:'NFHS-5',data:C.bins.n5,backgroundColor:'#0f766e',borderRadius:4}]},options:{scales:{x:{title:{display:true,text:'Households with insurance (%)'}},y:{title:{display:true,text:'Districts'}}}}});
+new Chart($('c4'),{type:'scatter',data:{datasets:[{label:'District',data:C.sc,backgroundColor:'rgba(15,118,110,.55)'}]},options:{plugins:{legend:{display:false}},scales:{x:{title:{display:true,text:'Insurance coverage (%)'}},y:{title:{display:true,text:'Out-of-pocket cost per delivery (Rs)'}}}}})}
+})();
+</script></body></html>
