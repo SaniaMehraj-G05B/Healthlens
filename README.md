@@ -11,9 +11,9 @@ Studies district-level NFHS-4 and NFHS-5 data on health insurance coverage and o
 
 | Part | What is in it |
 |---|---|
-| `eda/` | `EDA_project.ipynb` (Colab/Jupyter notebook) and the dataset CSV |
-| `dbms/` | `schema.sql`, `data.sql`, `queries.sql` (MySQL 8) |
-| root, `css/`, `js/`, `images/` | The website: 4 HTML pages, Tailwind and custom CSS, JavaScript, ER diagram image |
+| `EDA_project.ipynb`, CSV | `EDA_project.ipynb` (Colab/Jupyter notebook) and the dataset CSV |
+| `schema.sql`, `data.sql`, `queries.sql` | `schema.sql`, `data.sql`, `queries.sql` (MySQL 8) |
+| 4 HTML pages, `style.css`, `tailwind.css`, `main.js`, `data.js`, `chart.umd.js`, `er-diagram.svg` | The website: 4 HTML pages, Tailwind and custom CSS, JavaScript, ER diagram image |
 
 ## How the parts connect
 `nfhs_district_health_long.csv` -> cleaned and explored in Colab (EDA) -> loaded into 6 normalised MySQL tables (DBMS) -> query results and chart data shown on the website (FSD).
